@@ -15,6 +15,7 @@ The alpha ships **9 applications plus Firefox ESR**, all with real system backen
 | Image viewer | `matview` | Views images as a real Wayland client | Wayland client smoke test |
 | Screenshot tool | `matshot` | Screen capture via `wlr_screencopy_manager_v1` in `matcomp` | |
 | Calendar | `matcal` | Persistent local events (JSON storage) | Unit tests (`ctest` matcal) |
+| Installer *(Alpha 0.3.0, in development)* | `matinstall` | Graphical wizard over `matinstall-core`: real disk enumeration, ext4/Btrfs, dry-run plan, explicit erase confirmation, live progress | Safe-refusal unit tests; desktop menu entry and hotkey `Ctrl+Alt+I` |
 | Browser | Firefox ESR via `/usr/bin/matbrowser` | Native Wayland, dedicated profile under `~/.local/share/materialized/firefox-profile`, Material 3 `userChrome.css` generated from the live wallpaper scheme | Hotkey `Ctrl+Alt+B`; packaged, not forked (D-020) |
 
 The `apps/` tree also contains `matgallery`, which is not part of the documented nine-app suite above.
@@ -22,7 +23,8 @@ The `apps/` tree also contains `matgallery`, which is not part of the documented
 ## Launching apps
 
 - From the shell's **application launcher** (with search), which discovers real `.desktop` entries.
-- Compositor hotkeys: **`Ctrl+Alt+T`** terminal, **`Ctrl+Alt+B`** browser.
+- Compositor hotkeys: **`Ctrl+Alt+T`** terminal, **`Ctrl+Alt+B`** browser, **`Ctrl+Alt+I`** installer wizard *(0.3.0)*.
+- *(0.3.0)* Right-click on the **desktop wallpaper** opens a Material 3 context menu with all apps including the installer; double-click opens the launcher.
 - XDG autostart is supported as a mechanism, but the 0.2.0 demo autostart entries were removed in 0.2.1: **apps open only on user action**.
 
 ## Building and testing the apps

@@ -28,6 +28,14 @@ Fixes for the VMware Workstation Pro 25H2 report (no cursor, dead keyboard, unwa
 
 ISO SHA-256: `c5d2b42c33d477f3a6480614822d8b98aadb05869f5f062afad469ebc1d73886` - checklist: [docs/ALPHA-0.2.1.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.1.md).
 
+### Alpha 0.3.0 - installer, desktop interaction & workspaces (in development)
+
+- **Graphical installer wizard (`matinstall`)** wrapping the safe installer core: Welcome → Disk (real lsblk enumeration, live media excluded) → Options (ext4 default / Btrfs, hostname/username/password) → Summary (dry-run plan, password-redacted) → Confirm (erase checkbox gates Install) → Progress (live subprocess stream) → Done (Reboot on click only). Openable from the live desktop menu or `Ctrl+Alt+I`. No simulated installs, no fake progress.
+- **Interactive desktop background**: right-click opens a Material 3 context menu with real launch entries (Terminal, Browser, Files, Settings, Screenshot, Calendar, separator, Install Materialized Linux, Change wallpaper…); double-click opens the launcher; single click dismisses. The shell presents itself as a wlr-layer-shell background surface receiving real pointer events.
+- **Workspaces fully working**: Super+1..4 switch, Super+Shift+symbol move, Super+Tab / Super+Shift+Tab cycle; control socket `$XDG_RUNTIME_DIR/matcomp-control.sock` with a line protocol; `matcompctl` CLI; panel workspace chips with active emphasis and a change OSD.
+
+Checklist: [docs/ALPHA-0.3.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.3.md).
+
 ## Current scope vs the full vision
 
 | Area | Alpha (current) | Full roadmap |
