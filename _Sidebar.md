@@ -10,6 +10,9 @@
 - [Roadmap and Status](Roadmap-and-Status)
 - [Design Decisions](Design-Decisions)
 - [Troubleshooting](Troubleshooting)
+- [Contributing](Contributing)
+- [License](License)
+- [Security](Security)
 
 ---
 
