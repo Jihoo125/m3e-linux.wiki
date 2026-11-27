@@ -49,6 +49,9 @@ Still in progress: music player, software center, full Settings coverage, lock s
 | [Roadmap and Status](Roadmap-and-Status) | Released milestones, current scope, and remaining work |
 | [Design Decisions](Design-Decisions) | The accepted architecture and platform decisions |
 | [Troubleshooting](Troubleshooting) | VM boot/input problems and WSL build problems, with fixes |
+| [Contributing](Contributing) | Ground rules, dev setup, checks by area, PR workflow |
+| [License](License) | MIT license and third-party notices |
+| [Security](Security) | Supported versions and private vulnerability reporting |
 
 ## Source documentation
 
@@ -61,3 +64,4 @@ This wiki summarizes the repository's own docs. When in doubt, those are authori
 - [docs/ROADMAP.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ROADMAP.md) and [docs/TODO.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/TODO.md)
 - [docs/DECISIONS.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/DECISIONS.md)
 - Release checklists: [Alpha 0.1](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.1.md), [Alpha 0.2](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.md), [Alpha 0.2.1](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.1.md)
+- Community: [CONTRIBUTING.md](https://github.com/Jihoo125/m3e-linux/blob/main/CONTRIBUTING.md), [LICENSE.md](https://github.com/Jihoo125/m3e-linux/blob/main/LICENSE.md), [SECURITY.md](https://github.com/Jihoo125/m3e-linux/blob/main/SECURITY.md)
