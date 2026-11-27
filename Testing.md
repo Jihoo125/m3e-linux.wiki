@@ -12,6 +12,9 @@ The project separates host-agnostic pure-logic unit tests from Linux-only compos
 | Calendar | `ctest` (matcal) | JSON event persistence |
 | Calculator / text editor | run by `bash build/build-core-apps.sh` | Arithmetic parser, document writer |
 | Installer core | `bash build/test-installer.sh` | JSON validation, UEFI/BIOS geometry, 4K alignment, capacity and overflow, ext4/Btrfs command generation, password redaction, subprocess I/O, mount rollback. **Dry-run only - never touches a real disk** |
+| Installer wizard *(0.3.0)* | `ctest --test-dir build/matinstall` | Backend disk filtering, firmware detection, confirmation gating, password redaction; safe-refusal paths only |
+| Workspace control *(0.3.0)* | `bash build/test-workspaces.sh` | Headless compositor + `matcompctl`: status, workspace switch, next/prev wrap, launch/close, error replies, socket cleanup |
+| Desktop interaction *(0.3.0)* | `bash build/test-shell-desktop.sh` | Real QMouseEvents on the shell: right-click menu, menu launches (stub binaries on PATH), double-click launcher, workspace chips + OSD; then a real Wayland-client smoke under headless matcomp |
 
 ## Integration scripts
 

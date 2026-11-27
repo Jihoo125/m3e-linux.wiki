@@ -65,7 +65,7 @@ Two colour propagation paths:
 | `org.materialized.Theme1` | session bus | Theme controls and `SchemeChanged` notification (incl. `SetVariant` for the Expressive color style) |
 | `org.materialized.Shell1` | session bus | Shell control |
 | `org.materialized.Installer1` | system bus, polkit-gated | Privileged installer operations |
-| Compositor control socket | `/run/user/$UID/matcomp.sock` | Compositor control |
+| Compositor control socket | `$XDG_RUNTIME_DIR/matcomp-control.sock` | Workspace control line protocol (`status`, `workspace N`, `next`, `prev`, `launch`, `close`); driven by the `matcompctl` CLI and the shell's workspace chips *(0.3.0)* |
 | File contracts | `/run/user/$UID/materialized/theme/` | Scheme JSON/QML/GTK/xrdb artifacts, Firefox `userChrome.css` |
 
 `matshell` also implements `org.freedesktop.Notifications`; notification rules and Do-Not-Disturb are owned by `matsessiond` (D-024).
