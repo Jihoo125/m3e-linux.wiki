@@ -13,7 +13,7 @@ The canonical policy is [SECURITY.md](https://github.com/Jihoo125/m3e-linux/blob
 
 **Do not open a public GitHub issue for security vulnerabilities.**
 
-Email **jihoo125@jihoo125.it.kr** with a description and impact, reproduction steps or PoC, the affected component and ISO version/SHA-256, and (for VM issues) the hypervisor/firmware/guest configuration. If GitHub's private vulnerability reporting is enabled on the repository, you can use that instead.
+Email **jihoo.lee@jihoo125.it.kr** with a description and impact, reproduction steps or PoC, the affected component and ISO version/SHA-256, and (for VM issues) the hypervisor/firmware/guest configuration. If GitHub's private vulnerability reporting is enabled on the repository, you can use that instead.
 
 This is a small alpha project: response is best-effort, with acknowledgment as soon as possible and credit in the fix notes if you want it. Confirmed fixes land on `main`, ship in the next alpha tag, and are documented in the release checklist.
 
