@@ -1,6 +1,6 @@
 # Applications
 
-The alpha ships **9 applications plus Firefox ESR**, all with real system backends - no mock data (decision D-022). Unit tests exist wherever there is logic to test.
+The alpha ships **10 applications plus Firefox ESR**, all with real system backends - no mock data (decision D-022). Unit tests exist wherever there is logic to test.
 
 ## The suite
 
@@ -15,7 +15,7 @@ The alpha ships **9 applications plus Firefox ESR**, all with real system backen
 | Image viewer | `matview` | Views images as a real Wayland client | Wayland client smoke test |
 | Screenshot tool | `matshot` | Screen capture via `wlr_screencopy_manager_v1` in `matcomp` | |
 | Calendar | `matcal` | Persistent local events (JSON storage) | Unit tests (`ctest` matcal) |
-| Installer *(Alpha 0.3.0, in development)* | `matinstall` | Graphical wizard over `matinstall-core`: real disk enumeration, ext4/Btrfs, dry-run plan, explicit erase confirmation, live progress | Safe-refusal unit tests; desktop menu entry and hotkey `Ctrl+Alt+I` |
+| Installer *(Alpha 0.3.0)* | `matinstall` | Graphical wizard over `matinstall-core`: real disk enumeration, ext4/Btrfs, dry-run plan, explicit erase confirmation, live progress | Safe-refusal unit tests; desktop menu entry and hotkey `Ctrl+Alt+I` |
 | Browser | Firefox ESR via `/usr/bin/matbrowser` | Native Wayland, dedicated profile under `~/.local/share/materialized/firefox-profile`, Material 3 `userChrome.css` generated from the live wallpaper scheme | Hotkey `Ctrl+Alt+B`; packaged, not forked (D-020) |
 
 The `apps/` tree also contains `matgallery`, which is not part of the documented nine-app suite above.

@@ -16,7 +16,7 @@ M3 Expressive motion physics, shape morph and emphasized type; Expressive color 
 
 ISO SHA-256: `c7956d6895a15d6449f14e6e73b22b0c7549f31e54400458ad087b518b10a574`
 
-### Alpha 0.2.1 - input & cursor correctness (released 2026-11-21, current)
+### Alpha 0.2.1 - input & cursor correctness (released 2026-11-21, superseded)
 
 Fixes for the VMware Workstation Pro 25H2 report (no cursor, dead keyboard, unwanted auto-opened apps):
 
@@ -28,7 +28,7 @@ Fixes for the VMware Workstation Pro 25H2 report (no cursor, dead keyboard, unwa
 
 ISO SHA-256: `c5d2b42c33d477f3a6480614822d8b98aadb05869f5f062afad469ebc1d73886` - checklist: [docs/ALPHA-0.2.1.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.1.md).
 
-### Alpha 0.3.0 - installer, desktop interaction & workspaces (in development)
+### Alpha 0.3.0 - installer, desktop interaction & workspaces (released 2026-11-30, current)
 
 - **Graphical installer wizard (`matinstall`)** wrapping the safe installer core: Welcome → Disk (real lsblk enumeration, live media excluded) → Options (ext4 default / Btrfs, hostname/username/password) → Summary (dry-run plan, password-redacted) → Confirm (erase checkbox gates Install) → Progress (live subprocess stream) → Done (Reboot on click only). Openable from the live desktop menu or `Ctrl+Alt+I`. No simulated installs, no fake progress.
 - **Interactive desktop background**: right-click opens a Material 3 context menu with real launch entries (Terminal, Browser, Files, Settings, Screenshot, Calendar, separator, Install Materialized Linux, Change wallpaper…); double-click opens the launcher; single click dismisses. The shell presents itself as a wlr-layer-shell background surface receiving real pointer events.
