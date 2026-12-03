@@ -11,11 +11,10 @@ A **Material 3 desktop distribution** for x86_64 Intel and AMD computers, built 
 
 ## Current status (as of 2026-12-03)
 
-**Alpha 0.3.2** is the current release — fixes the P0 live-desktop pointer routing
-bug (layer surfaces were all parented into `top_tree_`, so the background shell
-rendered above app windows and stole their input) and adds a true OVERLAY layer
-surface for the desktop context menu and workspace OSD. The 0.3.x feature set stands:
-graphical installer wizard, interactive desktop background, and fully working workspaces.
+**Alpha 0.3.3** is the current release — P1 features on top of the 0.3.2 P0 fix:
+Alt+Tab / Alt+Shift+Tab window focus cycling, real volume/brightness OSD on the
+overlay surface (PipeWire / kernel backlight events), and a panel TOP-layer exclusive
+zone so application windows no longer overlap the panel.
 
 - Real keyboard/pointer input everywhere (before 0.2.1 the libinput backend was never created).
 - Keyboard focus for newly mapped windows.
@@ -27,11 +26,11 @@ The Debian 13 live ISO boots to the visible QML desktop in both UEFI and BIOS QE
 
 | | |
 |---|---|
-| Current ISO | `materialized-0.3.2-amd64.iso` |
-| SHA-256 | `0461c545393e16e8fe1728b50cb398d88f10ef7580e9b6ec184fdd1505705f33` |
-| Tag | `v0.3.2` |
-| Download | [v0.3.2 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.2) (ISO + SHA-256 + package manifest) |
-| Release checklist | [ALPHA-0.3.2](ALPHA-0.3.2) |
+| Current ISO | `materialized-0.3.3-amd64.iso` |
+| SHA-256 | `eb7b1cc8a4b4796948c813d4a2bb6ac4a0ed98ee88d500ad1b19054adf72f154` |
+| Tag | `v0.3.3` |
+| Download | [v0.3.3 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.3) (ISO + SHA-256 + package manifest) |
+| Release checklist | [ALPHA-0.3.3](ALPHA-0.3.3) |
 
 ## What is implemented
 

@@ -28,7 +28,15 @@ Fixes for the VMware Workstation Pro 25H2 report (no cursor, dead keyboard, unwa
 
 ISO SHA-256: `c5d2b42c33d477f3a6480614822d8b98aadb05869f5f062afad469ebc1d73886` - checklist: [docs/ALPHA-0.2.1.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.1.md).
 
-### Alpha 0.3.2 - P0 layer routing fix + overlay menu/OSD (released 2026-12-03, current)
+### Alpha 0.3.3 - P1 features (released 2026-12-03, current)
+
+Alt+Tab / Alt+Shift+Tab window focus cycling (`Server::cycle_focus()`), real
+volume/brightness OSD on the overlay surface (driven by DeviceBackend property
+changes from PipeWire / kernel backlight), and a panel TOP-layer exclusive zone
+(56px) so application windows are placed below the panel. ISO SHA-256:
+`eb7b1cc8a4b4796948c813d4a2bb6ac4a0ed98ee88d500ad1b19054adf72f154`.
+
+### Alpha 0.3.2 - P0 layer routing fix + overlay menu/OSD (released 2026-12-03, superseded)
 
 Fixes the P0 live-desktop pointer routing bug: `arrange_layer()` now parents each
 layer surface into the scene tree matching its requested layer
