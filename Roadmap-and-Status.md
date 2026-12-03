@@ -28,7 +28,15 @@ Fixes for the VMware Workstation Pro 25H2 report (no cursor, dead keyboard, unwa
 
 ISO SHA-256: `c5d2b42c33d477f3a6480614822d8b98aadb05869f5f062afad469ebc1d73886` - checklist: [docs/ALPHA-0.2.1.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.1.md).
 
-### Alpha 0.3.0 - installer, desktop interaction & workspaces (released 2026-11-30, current)
+### Alpha 0.3.1 - hardening (released 2026-12-03, current)
+
+Clean production code (debug traces removed), reliable acceptance harness
+(complete-PPM capture gating, deterministic pointer injection), normalized script
+line endings. The 0.3.0 feature set stands. ISO SHA-256:
+`6d7b8ec34d88f44369e9cdadf7c4097d2ad82564bc090444fe4989f88abc9b30`.
+Live background right-click / overlay-layer menu is the next P0 item (0.3.2).
+
+### Alpha 0.3.0 - installer, desktop interaction & workspaces (released 2026-11-30, superseded)
 
 - **Graphical installer wizard (`matinstall`)** wrapping the safe installer core: Welcome → Disk (real lsblk enumeration, live media excluded) → Options (ext4 default / Btrfs, hostname/username/password) → Summary (dry-run plan, password-redacted) → Confirm (erase checkbox gates Install) → Progress (live subprocess stream) → Done (Reboot on click only). Openable from the live desktop menu or `Ctrl+Alt+I`. No simulated installs, no fake progress.
 - **Interactive desktop background**: right-click opens a Material 3 context menu with real launch entries (Terminal, Browser, Files, Settings, Screenshot, Calendar, separator, Install Materialized Linux, Change wallpaper…); double-click opens the launcher; single click dismisses. The shell presents itself as a wlr-layer-shell background surface receiving real pointer events.

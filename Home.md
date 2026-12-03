@@ -4,10 +4,11 @@ A **Material 3 desktop distribution** for x86_64 Intel and AMD computers, built 
 
 > **Alpha software. Do not install it on a production machine.** Test the live ISO in a VM or on a dedicated spare machine. The complete distribution described in the roadmap is not finished.
 
-## Current status (as of 2026-11-30)
+## Current status (as of 2026-12-03)
 
-**Alpha 0.3.0** is the current release — a graphical installer wizard, an interactive
-desktop background and fully working workspaces — on top of the 0.2.1 correctness base:
+**Alpha 0.3.1** is the current release — a hardening pass on 0.3.0 (clean production
+code, reliable acceptance harness) — which added the graphical installer wizard, an
+interactive desktop background and fully working workspaces on top of the 0.2.1 base:
 
 - Real keyboard/pointer input everywhere (before 0.2.1 the libinput backend was never created).
 - Keyboard focus for newly mapped windows.
@@ -18,11 +19,11 @@ The Debian 13 live ISO boots to the visible QML desktop in both UEFI and BIOS QE
 
 | | |
 |---|---|
-| Current ISO | `materialized-0.3.0-amd64.iso` |
-| SHA-256 | `6c21c31e6166e907b614a7e4cb5efced28a9f7ee0e1b6ac9c99c62edc38f948b` |
-| Tag | `v0.3.0` |
-| Download | [v0.3.0 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.0) (ISO + SHA-256 + package manifest) |
-| Release checklist | [docs/ALPHA-0.3.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.3.md) |
+| Current ISO | `materialized-0.3.1-amd64.iso` |
+| SHA-256 | `6d7b8ec34d88f44369e9cdadf7c4097d2ad82564bc090444fe4989f88abc9b30` |
+| Tag | `v0.3.1` |
+| Download | [v0.3.1 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.1) (ISO + SHA-256 + package manifest) |
+| Release checklist | [docs/ALPHA-0.3.1.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.3.1.md) |
 
 ## What is implemented
 
@@ -64,5 +65,5 @@ This wiki summarizes the repository's own docs. When in doubt, those are authori
 - [docs/RUNNING-ON-VMS.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/RUNNING-ON-VMS.md)
 - [docs/ROADMAP.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ROADMAP.md) and [docs/TODO.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/TODO.md)
 - [docs/DECISIONS.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/DECISIONS.md)
-- Release checklists: [Alpha 0.1](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.1.md), [Alpha 0.2](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.md), [Alpha 0.2.1](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.3.md)
+- Release checklists: [Alpha 0.1](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.1.md), [Alpha 0.2](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.md), [Alpha 0.2.1](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.3.1.md)
 - Community: [CONTRIBUTING.md](https://github.com/Jihoo125/m3e-linux/blob/main/CONTRIBUTING.md), [LICENSE.md](https://github.com/Jihoo125/m3e-linux/blob/main/LICENSE.md), [SECURITY.md](https://github.com/Jihoo125/m3e-linux/blob/main/SECURITY.md)
