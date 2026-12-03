@@ -1,7 +1,7 @@
 # Materialized Linux
 
 > **Canonical documentation now lives in the Zensical docs site:**
-> <https://m3e-linux-docs.vercel.app/> (source:
+> <https://docs.m3e.jihoo125.it.kr/> (source:
 > [Jihoo125/m3e-linux-docs](https://github.com/Jihoo125/m3e-linux-docs)).
 > This wiki is kept as a mirror; edit the docs repo, not the wiki.
 
