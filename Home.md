@@ -1,5 +1,10 @@
 # Materialized Linux
 
+> **Canonical documentation now lives in the Zensical docs site:**
+> <https://m3e-linux-docs.vercel.app/> (source:
+> [Jihoo125/m3e-linux-docs](https://github.com/Jihoo125/m3e-linux-docs)).
+> This wiki is kept as a mirror; edit the docs repo, not the wiki.
+
 A **Material 3 desktop distribution** for x86_64 Intel and AMD computers, built on Debian 13 (trixie) with a real wlroots Wayland compositor, a Qt 6 / QML shell, and a from-spec CAM16/HCT dynamic color engine.
 
 > **Alpha software. Do not install it on a production machine.** Test the live ISO in a VM or on a dedicated spare machine. The complete distribution described in the roadmap is not finished.
