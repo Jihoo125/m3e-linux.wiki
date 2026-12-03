@@ -28,13 +28,21 @@ Fixes for the VMware Workstation Pro 25H2 report (no cursor, dead keyboard, unwa
 
 ISO SHA-256: `c5d2b42c33d477f3a6480614822d8b98aadb05869f5f062afad469ebc1d73886` - checklist: [docs/ALPHA-0.2.1.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.1.md).
 
-### Alpha 0.3.1 - hardening (released 2026-12-03, current)
+### Alpha 0.3.2 - P0 layer routing fix + overlay menu/OSD (released 2026-12-03, current)
+
+Fixes the P0 live-desktop pointer routing bug: `arrange_layer()` now parents each
+layer surface into the scene tree matching its requested layer
+(BACKGROUND/BOTTOM/TOP/OVERLAY). Previously ALL layers were parented into
+`top_tree_`, so the shell's BACKGROUND surface rendered above app windows and stole
+their input. Adds a true OVERLAY layer surface for the desktop context menu and
+workspace OSD. Non-interactive layers no longer steal keyboard focus.
+
+### Alpha 0.3.1 - hardening (released 2026-12-03, superseded)
 
 Clean production code (debug traces removed), reliable acceptance harness
 (complete-PPM capture gating, deterministic pointer injection), normalized script
 line endings. The 0.3.0 feature set stands. ISO SHA-256:
 `6d7b8ec34d88f44369e9cdadf7c4097d2ad82564bc090444fe4989f88abc9b30`.
-Live background right-click / overlay-layer menu is the next P0 item (0.3.2).
 
 ### Alpha 0.3.0 - installer, desktop interaction & workspaces (released 2026-11-30, superseded)
 

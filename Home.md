@@ -11,24 +11,27 @@ A **Material 3 desktop distribution** for x86_64 Intel and AMD computers, built 
 
 ## Current status (as of 2026-12-03)
 
-**Alpha 0.3.1** is the current release — a hardening pass on 0.3.0 (clean production
-code, reliable acceptance harness) — which added the graphical installer wizard, an
-interactive desktop background and fully working workspaces on top of the 0.2.1 base:
+**Alpha 0.3.2** is the current release — fixes the P0 live-desktop pointer routing
+bug (layer surfaces were all parented into `top_tree_`, so the background shell
+rendered above app windows and stole their input) and adds a true OVERLAY layer
+surface for the desktop context menu and workspace OSD. The 0.3.x feature set stands:
+graphical installer wizard, interactive desktop background, and fully working workspaces.
 
 - Real keyboard/pointer input everywhere (before 0.2.1 the libinput backend was never created).
 - Keyboard focus for newly mapped windows.
 - A visible software cursor on every virtual GPU.
-- The 0.2.0 demo autostart was removed: apps open only via the launcher or `Ctrl+Alt+T` / `Ctrl+Alt+B`.
+- Correct layer-shell routing: BACKGROUND/BOTTOM/TOP/OVERLAY surfaces go to their proper scene trees.
+- Desktop menu and workspace OSD render above application windows via a dedicated overlay surface.
 
 The Debian 13 live ISO boots to the visible QML desktop in both UEFI and BIOS QEMU with end-to-end typed-input proof, and boots on VMware Workstation Pro 25H2.
 
 | | |
 |---|---|
-| Current ISO | `materialized-0.3.1-amd64.iso` |
-| SHA-256 | `6d7b8ec34d88f44369e9cdadf7c4097d2ad82564bc090444fe4989f88abc9b30` |
-| Tag | `v0.3.1` |
-| Download | [v0.3.1 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.1) (ISO + SHA-256 + package manifest) |
-| Release checklist | [docs/ALPHA-0.3.1.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.3.1.md) |
+| Current ISO | `materialized-0.3.2-amd64.iso` |
+| SHA-256 | *(recorded on release)* |
+| Tag | `v0.3.2` |
+| Download | [v0.3.2 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.2) (ISO + SHA-256 + package manifest) |
+| Release checklist | [ALPHA-0.3.2](ALPHA-0.3.2) |
 
 ## What is implemented
 
