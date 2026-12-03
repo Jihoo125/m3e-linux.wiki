@@ -28,7 +28,7 @@ The Debian 13 live ISO boots to the visible QML desktop in both UEFI and BIOS QE
 | | |
 |---|---|
 | Current ISO | `materialized-0.3.2-amd64.iso` |
-| SHA-256 | *(recorded on release)* |
+| SHA-256 | `0461c545393e16e8fe1728b50cb398d88f10ef7580e9b6ec184fdd1505705f33` |
 | Tag | `v0.3.2` |
 | Download | [v0.3.2 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.2) (ISO + SHA-256 + package manifest) |
 | Release checklist | [ALPHA-0.3.2](ALPHA-0.3.2) |
