@@ -28,7 +28,20 @@ Fixes for the VMware Workstation Pro 25H2 report (no cursor, dead keyboard, unwa
 
 ISO SHA-256: `c5d2b42c33d477f3a6480614822d8b98aadb05869f5f062afad469ebc1d73886` - checklist: [docs/ALPHA-0.2.1.md](https://github.com/Jihoo125/m3e-linux/blob/main/docs/ALPHA-0.2.1.md).
 
-### Alpha 0.3.3 - P1 features (released 2026-12-03, current)
+### Alpha 0.3.4 - VMware/QEMU black-screen & live layer-shell fixes (released 2026-12-26, current)
+
+Fixes the VMware and QEMU black desktop screen: all 12 Wayland listener structs
+in `matshell` made `static const` (fixing the live-session SIGSEGV), proper
+`wlr_scene_surface` creation for layer surfaces in `matcomp`, non-blocking
+`QEvent::UpdateRequest` handling for live redraws and offscreen screenshots,
+complete `wl_pointer` v5 opcodes, `Q_INVOKABLE` `hasOverlay()`, click-through
+overlay/panel input regions, panel-respecting window placement, and an honest
+`Shell layer surface mapped` acceptance gate. Verified on UEFI+BIOS QEMU and
+VMware Workstation Pro (1280×800 live desktop VNC capture, zero segfaults).
+ISO SHA-256: `52d8a5d80657749a97b72796074f77899aea57d6f2d0085a27660201d90873fb`.
+Checklist: [ALPHA-0.3.4](ALPHA-0.3.4).
+
+### Alpha 0.3.3 - P1 features (released 2026-12-03, superseded)
 
 Alt+Tab / Alt+Shift+Tab window focus cycling (`Server::cycle_focus()`), real
 volume/brightness OSD on the overlay surface (driven by DeviceBackend property

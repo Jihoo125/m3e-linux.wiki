@@ -16,6 +16,8 @@
 
 **Release checklists**
 
+- [Alpha 0.3.4](ALPHA-0.3.4)
+- [Alpha 0.3.3](ALPHA-0.3.3)
 - [Alpha 0.3.2](ALPHA-0.3.2)
 - [Alpha 0.3.1](ALPHA-0.3.1)
 - [Alpha 0.3.0](ALPHA-0.3)

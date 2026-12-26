@@ -9,28 +9,30 @@ A **Material 3 desktop distribution** for x86_64 Intel and AMD computers, built 
 
 > **Alpha software. Do not install it on a production machine.** Test the live ISO in a VM or on a dedicated spare machine. The complete distribution described in the roadmap is not finished.
 
-## Current status (as of 2026-12-03)
+## Current status (as of 2026-12-26)
 
-**Alpha 0.3.3** is the current release — P1 features on top of the 0.3.2 P0 fix:
-Alt+Tab / Alt+Shift+Tab window focus cycling, real volume/brightness OSD on the
-overlay surface (PipeWire / kernel backlight events), and a panel TOP-layer exclusive
-zone so application windows no longer overlap the panel.
+**Alpha 0.3.4** is the current release — a correctness release fixing the VMware
+and QEMU black desktop screen (static Wayland listeners in `matshell`, proper
+`wlr_scene_surface` attachment for layer surfaces in `matcomp`, non-blocking
+`UpdateRequest` handling for live redraws and offscreen screenshots, complete
+`wl_pointer` v5 opcodes, click-through overlay/panel input regions, and an honest
+`Shell layer surface mapped` acceptance gate).
 
 - Real keyboard/pointer input everywhere (before 0.2.1 the libinput backend was never created).
 - Keyboard focus for newly mapped windows.
 - A visible software cursor on every virtual GPU.
-- Correct layer-shell routing: BACKGROUND/BOTTOM/TOP/OVERLAY surfaces go to their proper scene trees.
-- Desktop menu and workspace OSD render above application windows via a dedicated overlay surface.
+- Correct layer-shell scene attachment and routing: BACKGROUND/BOTTOM/TOP/OVERLAY surfaces render in their proper scene trees.
+- Desktop menu and workspace/volume/brightness OSDs render above application windows via a dedicated overlay surface.
 
-The Debian 13 live ISO boots to the visible QML desktop in both UEFI and BIOS QEMU with end-to-end typed-input proof, and boots on VMware Workstation Pro 25H2.
+The Debian 13 live ISO boots to the visible QML desktop in both UEFI and BIOS QEMU with end-to-end typed-input proof, and cold-boots to the visible 1280×800 desktop on VMware Workstation Pro 25H2 (zero segfaults).
 
 | | |
 |---|---|
-| Current ISO | `materialized-0.3.3-amd64.iso` |
-| SHA-256 | `eb7b1cc8a4b4796948c813d4a2bb6ac4a0ed98ee88d500ad1b19054adf72f154` |
-| Tag | `v0.3.3` |
-| Download | [v0.3.3 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.3) (ISO + SHA-256 + package manifest) |
-| Release checklist | [ALPHA-0.3.3](ALPHA-0.3.3) |
+| Current ISO | `materialized-0.3.4-amd64.iso` |
+| SHA-256 | `52d8a5d80657749a97b72796074f77899aea57d6f2d0085a27660201d90873fb` |
+| Tag | `v0.3.4` |
+| Download | [v0.3.4 release](https://github.com/Jihoo125/m3e-linux/releases/tag/v0.3.4) (ISO + SHA-256 + package manifest) |
+| Release checklist | [ALPHA-0.3.4](ALPHA-0.3.4) |
 
 ## What is implemented
 
